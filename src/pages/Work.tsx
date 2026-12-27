@@ -2,7 +2,6 @@
 import { useState } from "react";
 import {
   ArrowRight,
-  ArrowUpRight,
   GraduationCap,
   Scissors,
   Utensils,
