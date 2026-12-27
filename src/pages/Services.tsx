@@ -86,14 +86,14 @@ function ServicesHero() {
 
           {/* Desktop-only Badge */}
           <div className="-translate-y-40 mb-5 hidden max-w-full items-center gap-2 rounded-full border border-violet-200 bg-violet-50 px-4 py-2 text-sm font-bold text-slate-900 lg:inline-flex">
-            <span className="h-0.5 w-5 bg-violet-600" />
+            <span className="h-0.5 w- bg-violet-600" />
             Our Services
           </div>
 
           {/* Heading */}
           <h1 className="text-3xl font-extrabold leading-[1.12] tracking-tight text-slate-950 sm:text-5xl lg:text-[58px]">
             Our{" "}
-            <span className="block bg-gradient-to-r from-violet-600 via-blue-500 to-purple-600 bg-clip-text text-transparent">
+            <span className=" bg-gradient-to-r from-violet-600 via-blue-500 to-purple-600 bg-clip-text text-transparent">
               Services
             </span>
           </h1>

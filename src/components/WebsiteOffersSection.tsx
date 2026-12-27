@@ -447,7 +447,7 @@ export default function WebsiteOffersSection() {
       <div className="relative mx-auto max-w-7xl">
         {/* Centered Header */}
         <div className="mx-auto max-w-3xl text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-violet-200/80 bg-white/90 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-indigo-950 shadow-sm">
+          <div className="mt-10 inline-flex items-center gap-2 rounded-full border border-violet-200/80 bg-white/90 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-indigo-950 shadow-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-violet-600" />
             Smart Website Solutions
           </div>
@@ -466,8 +466,8 @@ export default function WebsiteOffersSection() {
 
           <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-slate-600 sm:text-sm">
             {highlights.map((item) => (
-              <span key={item} className="inline-flex items-center gap-1.5">
-                <Check className="h-3.5 w-3.5 text-slate-500" strokeWidth={2.5} />
+              <span key={item} className="inline-flex font-bold items-center gap-1.5">
+                <Check className="h-3.5 w-3.5 text-green-500" strokeWidth={5} />
                 {item}
               </span>
             ))}

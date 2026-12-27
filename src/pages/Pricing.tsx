@@ -12,7 +12,7 @@ export default function Pricing() {
   return (
     <>
      {/* ================= HERO SECTION ================= */}
-<section className="relative overflow-hidden bg-gradient-to-br from-[#f4f6ff] to-[#e6edff] pt-20 sm:pt-24 lg:pt-16">
+<section className="hidden relative overflow-hidden bg-gradient-to-br from-[#f4f6ff] to-[#e6edff] pt-20 sm:pt-24 lg:pt-16">
   {/* Subtle bluish ambient glow blobs */}
   {/* <div
     aria-hidden="true"
@@ -34,7 +34,7 @@ export default function Pricing() {
     </div>
 
     {/* Hero Visual - Below badge on mobile, right on desktop */}
-    <div className="order-2 flex h-80 w-full items-center justify-center overflow-visible sm:h-[450px] md:h-[520px] lg:order-2 lg:h-[700px]">
+    <div className="order-2 flex h-80 w-full items-center justify-center overflow-visible sm:h-[450px] md:h-[520px] lg:order-2 lg:h-[400px]">
       <img
         src={pricingPageImage}
         alt="Pricing crown illustration"
