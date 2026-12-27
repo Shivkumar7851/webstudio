@@ -53,7 +53,7 @@ const offers: WebsiteOffer[] = [
     price: "₹10,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=business-website",
+    href: "/contact",
     icon: Building2,
     theme: {
       topBar: "from-violet-600 via-purple-600 to-indigo-600",
@@ -81,7 +81,7 @@ const offers: WebsiteOffer[] = [
     price: "₹4,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=landing-page",
+    href: "/contact",
     icon: ArrowUpRight,
     theme: {
       topBar: "from-amber-500 via-orange-500 to-orange-600",
@@ -109,7 +109,7 @@ const offers: WebsiteOffer[] = [
     price: "₹11,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=coaching-website",
+    href: "/contact",
     icon: GraduationCap,
     theme: {
       topBar: "from-blue-600 via-indigo-600 to-blue-500",
@@ -137,7 +137,7 @@ const offers: WebsiteOffer[] = [
     price: "₹16,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=clinic-website",
+    href: "/contact",
     icon: HeartPulse,
     theme: {
       topBar: "from-teal-500 via-emerald-500 to-cyan-500",
@@ -165,7 +165,7 @@ const offers: WebsiteOffer[] = [
     price: "₹16,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=salon-website",
+    href: "/contact",
     icon: Scissors,
     theme: {
       topBar: "from-pink-500 via-rose-500 to-fuchsia-500",
@@ -193,7 +193,7 @@ const offers: WebsiteOffer[] = [
     price: "₹24,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=ecommerce-website",
+    href: "/contact",
     icon: ShoppingBag,
     theme: {
       topBar: "from-emerald-500 via-green-500 to-teal-500",
@@ -221,7 +221,7 @@ const offers: WebsiteOffer[] = [
     price: "₹12,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=restaurant-website",
+    href: "/contact",
     icon: Utensils,
     theme: {
       topBar: "from-rose-500 via-red-500 to-orange-500",
@@ -249,7 +249,7 @@ const offers: WebsiteOffer[] = [
     price: "₹7,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=portfolio-website",
+    href: "/contact",
     icon: Layers,
     theme: {
       topBar: "from-indigo-600 via-violet-600 to-blue-500",
@@ -277,7 +277,7 @@ const offers: WebsiteOffer[] = [
     price: "₹19,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=real-estate-website",
+    href: "/contact",
     icon: Home,
     theme: {
       topBar: "from-sky-500 via-cyan-500 to-blue-500",
@@ -305,7 +305,7 @@ const offers: WebsiteOffer[] = [
     price: "₹9,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=service-business-website",
+    href: "/contact",
     icon: Sparkles,
     theme: {
       topBar: "from-amber-500 via-yellow-500 to-orange-500",
@@ -333,7 +333,7 @@ const offers: WebsiteOffer[] = [
     price: "₹12,999",
     priceNote: "starting price",
     cta: "Discuss My Website",
-    href: "/contact?plan=blog-website",
+    href: "/contact",
     icon: FileText,
     theme: {
       topBar: "from-purple-600 via-fuchsia-600 to-violet-600",
@@ -361,7 +361,7 @@ const offers: WebsiteOffer[] = [
     price: "Custom quote",
     priceNote: "based on your needs",
     cta: "Get a Custom Quote",
-    href: "/contact?plan=custom-website",
+    href: "/contact",
     icon: Code2,
     theme: {
       topBar: "from-slate-700 via-slate-800 to-indigo-900",
