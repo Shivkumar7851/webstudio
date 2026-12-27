@@ -583,7 +583,7 @@ export default function WebsiteOffersSection() {
                   </ul>
 
                   {/* Bottom Gradient CTA */}
-                  <a
+                  <a 
                     href={offer.href}
                     className={`mt-8 flex w-full items-center justify-between rounded-2xl bg-gradient-to-r px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:brightness-105 ${offer.theme.cta}`}
                   >
