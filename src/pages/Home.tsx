@@ -7,10 +7,7 @@ import {
   Headphones,
   ShieldCheck,
   ThumbsUp,
-  GraduationCap,
   Scissors,
-  Utensils,
-  House,
   Coffee,
 } from "lucide-react";
 
