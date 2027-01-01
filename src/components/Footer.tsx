@@ -7,6 +7,8 @@ import {
   FaLinkedinIn,
   FaXTwitter,
 } from "react-icons/fa6";
+import footerLogoImage from '../assets/footerLogoImage.png'
+import { BsWhatsapp } from "react-icons/bs";
 
 export default function Footer() {
   return (
@@ -14,14 +16,18 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <Link to="/" className="text-2xl font-extrabold">
-            <span className="text-blue-400">W</span> WebStudio
+            <img
+                src={footerLogoImage}
+                alt="WebStudio Logo"
+                className="h-20 w-auto object-contain sm:h-26 lg:h-28"
+              />
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-400">
             We design and develop modern websites that help businesses grow
             and succeed in the digital world.
           </p>
           <div className="mt-6 flex gap-3">
-            {[FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter].map((Icon, i) => (
+            {[BsWhatsapp,FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter].map((Icon, i) => (
               <a
                 key={i}
                 href="#"
@@ -73,7 +79,7 @@ export default function Footer() {
       </div>
 
       <div className="mx-auto mt-12 max-w-7xl border-t border-slate-800 pt-7 text-center text-xs text-slate-500">
-        © {new Date().getFullYear()} WebStudio. All rights reserved.
+        © {new Date().getFullYear()} Nirdhi. All rights reserved.
       </div>
     </footer>
   );

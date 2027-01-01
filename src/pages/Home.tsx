@@ -11,9 +11,10 @@ import {
   Scissors,
   Utensils,
   House,
+  Coffee,
 } from "lucide-react";
 
-import laptop_image from "../assets/laptop_mobile.png";
+import homePageImage from '../assets/homePageImage.png';
 
 import { HiDesktopComputer, HiShoppingCart, HiUsers } from "react-icons/hi";
 import { FaStar, FaWrench } from "react-icons/fa";
@@ -21,6 +22,7 @@ import { IoTrophy } from "react-icons/io5";
 import { LiaWordpressSimple } from "react-icons/lia";
 import { IoMdColorPalette } from "react-icons/io";
 import { BsFillRocketTakeoffFill } from "react-icons/bs";
+import { BiMovie } from "react-icons/bi";
 
 const services = [
   {
@@ -69,11 +71,20 @@ const services = [
 
 const projects = [
   {
-    title: "Bright Academy",
-    category: "Education",
-    icon: GraduationCap,
+    title: "Brew & Bloom",
+    category: "Cafe",
+    icon: Coffee,
     image:
       "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900",
+    url: "https://premium-coffee-cafe-347.hostingersite.com/",
+  },
+  {
+    title: "Quick Show",
+    category: "Movie Ticket booking",
+    icon: BiMovie,
+    image:
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900",
+    url: "https://quickshow-bay.vercel.app/",
   },
   {
     title: "Royal Salon",
@@ -81,21 +92,17 @@ const projects = [
     icon: Scissors,
     image:
       "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900",
+    url: "",
   },
-  {
-    title: "Food Corner",
-    category: "Restaurant",
-    icon: Utensils,
-    image:
-      "https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=900",
-  },
-  {
-    title: "Dream Properties",
-    category: "Real Estate",
-    icon: House,
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900",
-  },
+  // {
+  //   title: "Food Corner",
+  //   category: "Restaurant",
+  //   icon: Utensils,
+  //   image:
+  //     "https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=900",
+  //   url: "",
+  // }
+  
 ];
 
 const stats = [
@@ -167,7 +174,7 @@ function Hero() {
         {/* Hero Visual */}
         <div className="order-1 flex h-80 w-full items-center justify-center overflow-visible sm:h-[450px] md:h-[520px] lg:order-2 lg:h-[680px]">
           <img
-            src={laptop_image}
+            src={homePageImage}
             alt="Website development"
             className="h-full w-full scale-160 object-contain sm:scale-160 lg:scale-140"
           />
@@ -312,19 +319,25 @@ function Projects() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {projects.map((project) => (
             <div
               key={project.title}
               className="group overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl"
             >
               <div className="relative h-40 overflow-hidden">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition duration-500 group-hover:scale-110"
-                />
+                  <img
+                    src={
+                      project.url
+                        ? `https://api.microlink.io/?url=${encodeURIComponent(
+                            project.url
+                          )}&screenshot=true&meta=false&embed=screenshot.url`
+                        : project.image
+                    }
+                    alt={project.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition duration-500 group-hover:scale-110"
+                  />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 to-transparent" />
 
@@ -342,13 +355,15 @@ function Projects() {
                   </h3>
                 </div>
 
-                <a
-                  href="#contact"
-                  aria-label={`View ${project.title}`}
-                  className="shrink-0 rounded-full bg-blue-600 p-2 text-white transition hover:bg-violet-600"
-                >
-                  <ArrowRight size={16} />
-                </a>
+                  <a
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Visit ${project.title} website`}
+                    className="shrink-0 rounded-full bg-blue-600 p-2 text-white transition hover:bg-violet-600"
+                  >
+                    <ArrowRight size={16} />
+                  </a>
               </div>
             </div>
           ))}

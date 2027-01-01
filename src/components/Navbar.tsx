@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { ArrowRight, Menu, X } from "lucide-react";
+import logoImage from '../assets/logoImage.png';
 
 const links = [
   { name: "Home", path: "/" },
@@ -47,25 +48,18 @@ export default function Navbar() {
     >
       <nav
         className={`relative mx-auto flex max-w-[1460px] items-center justify-between transition-all duration-300 ${
-          scrolled ? "py-3" : "py-4"
+          scrolled ? "py-1" : "py-2"
         }`}
       >
         {/* Logo */}
         {!scrolled && (
-          <Link to="/" className="flex shrink-0 items-center gap-3">
-            <span className="bg-gradient-to-r from-blue-500 to-violet-600 bg-clip-text text-5xl font-black text-transparent">
-              W
-            </span>
-
-            <div>
-              <h1 className="text-2xl font-extrabold text-slate-950">
-                WebStudio
-              </h1>
-              <p className="text-[11px] text-slate-500">
-                Design · Develop · Grow
-              </p>
-            </div>
-          </Link>
+            <Link to="/" className="flex shrink-0 items-center">
+              <img
+                src={logoImage}
+                alt="WebStudio Logo"
+                className="h-12 w-auto object-contain sm:h-14 lg:h-16"
+              />
+            </Link>
         )}
 
         {/* Desktop Navigation */}

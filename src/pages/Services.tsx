@@ -99,10 +99,66 @@ function ServicesHero() {
           </h1>
 
           {/* Subtitle */}
-          <p className="mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:mt-5 sm:text-lg">
-            End-to-end web solutions to build, grow and scale your online
-            presence.
+          {/* Additional Description */}
+          <p className="mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
+            We combine creativity, modern technology, and strategic thinking to
+            transform your ideas into powerful digital experiences. Whether you're
+            launching a new business or upgrading your existing platform, we're here
+            to help you every step of the way.
           </p>
+
+          {/* Service Highlights */}
+          <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {[
+              "Custom Website Development",
+              "Modern UI/UX Design",
+              "Web Application Development",
+              "Digital Solutions & Support",
+            ].map((item, index) => (
+              <div key={index} className="flex items-center gap-2.5">
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-violet-100 text-violet-600">
+                  ✓
+                </span>
+                <span className="text-sm font-semibold text-slate-700">
+                  {item}
+                </span>
+              </div>
+            ))}
+          </div>
+
+          {/* Call to Action */}
+          <div className="mt-7 flex flex-wrap items-center gap-4">
+            <a
+              href="/contact"
+              className="inline-flex items-center gap-2 rounded-xl bg-violet-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-violet-200 transition-all duration-300 hover:-translate-y-1 hover:bg-violet-700"
+            >
+              Get Started
+              <span>→</span>
+            </a>
+
+            {/* <a
+              href="#services"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 transition-colors hover:text-violet-600"
+            >
+              Explore Our Services
+              <span>↓</span>
+            </a> */}
+          </div>
+
+          {/* Bottom Trust Message */}
+          {/* <div className="mt-7 flex items-center gap-3 border-t border-violet-200 pt-5">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-xl shadow-sm">
+              🚀
+            </div>
+            <div>
+              <p className="text-sm font-bold text-slate-800">
+                Turning Ideas Into Reality
+              </p>
+              <p className="text-xs text-slate-500">
+                Creative thinking. Smart technology. Meaningful results.
+              </p>
+            </div>
+          </div> */}
 
         </div>
       </div>

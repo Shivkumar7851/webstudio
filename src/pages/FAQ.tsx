@@ -58,10 +58,11 @@ export default function FAQ() {
   return (
     <>
       {/* ================= HERO SECTION ================= */}
+
 <section className="relative overflow-hidden bg-white pt-20 sm:pt-24 lg:pt-16 bg-gradient-to-br from-[#f4f6ff] to-[#e6edff]">
   <div className="mx-auto grid max-w-[1460px] grid-cols-1 items-center gap-4 px-4 sm:px-6 lg:grid-cols-2 lg:gap-8 lg:px-10">
 
-    {/* Mobile-only Badge (above image on smaller screens) */}
+    {/* Mobile-only Badge */}
     <div className="order-1 mx-auto w-full max-w-2xl lg:hidden">
       <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-violet-200 bg-violet-50 px-3 py-2 text-xs font-bold text-slate-900 sm:px-4 sm:text-sm">
         <span className="h-0.5 w-5 bg-violet-600" />
@@ -69,7 +70,7 @@ export default function FAQ() {
       </div>
     </div>
 
-    {/* Hero Visual - Below badge on mobile, right on desktop */}
+    {/* Hero Visual */}
     <div className="order-2 flex h-80 w-full items-center justify-center overflow-visible sm:h-[450px] md:h-[520px] lg:order-2 lg:h-[680px]">
       <img
         src={faqPageImage}
@@ -78,7 +79,7 @@ export default function FAQ() {
       />
     </div>
 
-    {/* Hero Content - Below image on mobile, left on desktop */}
+    {/* Hero Content */}
     <div className="order-3 relative z-10 mx-auto w-full max-w-2xl pb-8 lg:order-1 lg:mx-10 lg:pb-0">
 
       {/* Desktop-only Badge */}
@@ -101,6 +102,70 @@ export default function FAQ() {
         process and more.
       </p>
 
+      {/* Additional Content */}
+      <div className="mt-7 space-y-5 sm:mt-8">
+
+        <p className="max-w-lg text-sm leading-7 text-slate-600 sm:text-base">
+          Have questions? We're here to make things simple. Explore our
+          helpful answers to learn more about how we work, what we offer,
+          and how we can help bring your ideas to life.
+        </p>
+
+        {/* Quick Information */}
+        <div className="grid grid-cols-2 gap-3 sm:gap-4">
+
+          <div className="flex items-start gap-3 rounded-xl border border-violet-100 bg-white/70 p-3 sm:p-4">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600">
+              <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16h6m-9 4 1.5-3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-3l-3 3H6Z" />
+              </svg>
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-slate-900">
+                Quick Answers
+              </h3>
+              <p className="mt-1 text-xs leading-5 text-slate-500">
+                Simple answers to your common questions.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3 rounded-xl border border-blue-100 bg-white/70 p-3 sm:p-4">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-blue-600">
+              <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+              </svg>
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-slate-900">
+                Save Your Time
+              </h3>
+              <p className="mt-1 text-xs leading-5 text-slate-500">
+                Find the information you need faster.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        {/* Support Message */}
+        {/* <div className="flex items-center gap-3 border-t border-violet-200/70 pt-5">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-violet-600 text-white">
+            <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 10h8m-8 4h5m-9 5 1.5-3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-3l-3 3H6Z" />
+            </svg>
+          </div>
+          <div>
+            <h3 className="text-sm font-bold text-slate-900">
+              Still have questions?
+            </h3>
+            <p className="text-xs leading-5 text-slate-500 sm:text-sm">
+              Our team is always happy to help you find the right answers.
+            </p>
+          </div>
+        </div> */}
+
+      </div>
     </div>
   </div>
 </section>

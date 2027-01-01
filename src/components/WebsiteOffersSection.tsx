@@ -453,7 +453,7 @@ export default function WebsiteOffersSection() {
           </div>
 
           <h2 className="mt-5 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl lg:text-[58px] lg:leading-[1.06]">
-            Your Budget. Your Business.
+            Your Budget. <br/>Your Business.
             <span className="block bg-gradient-to-r from-indigo-950 via-violet-800 to-indigo-900 bg-clip-text text-transparent">
               Your Website.
             </span>
