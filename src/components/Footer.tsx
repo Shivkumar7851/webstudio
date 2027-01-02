@@ -27,11 +27,39 @@ export default function Footer() {
             and succeed in the digital world.
           </p>
           <div className="mt-6 flex gap-3">
-            {[BsWhatsapp,FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter].map((Icon, i) => (
+            {[
+              {
+                Icon: BsWhatsapp,
+                href: "https://wa.me/917851965084",
+                label: "WhatsApp",
+              },
+              {
+                Icon: FaFacebookF,
+                href: "#",
+                label: "Facebook",
+              },
+              {
+                Icon: FaInstagram,
+                href: "#",
+                label: "Instagram",
+              },
+              {
+                Icon: FaLinkedinIn,
+                href: "#",
+                label: "LinkedIn",
+              },
+              {
+                Icon: FaXTwitter,
+                href: "#",
+                label: "Twitter",
+              },
+            ].map(({ Icon, href, label }) => (
               <a
-                key={i}
-                href="#"
-                aria-label={["Facebook", "Instagram", "LinkedIn", "Twitter"][i]}
+                key={label}
+                href={href}
+                target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+                aria-label={label}
                 className="rounded-full bg-slate-800 p-3 text-slate-300 transition hover:bg-violet-600 hover:text-white"
               >
                 <Icon size={18} />
